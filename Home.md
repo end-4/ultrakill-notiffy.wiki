@@ -12,7 +12,7 @@ This wiki will provide examples to demonstrate the use of Notiffy. The most impo
 
 # Setup
 
-Download Notiffy's package and copy the DLL inside to somewhere convenient, then reference it in your project, just like BepIn or other Unity DLLs.
+Download Notiffy's [package on Thunderstore](https://thunderstore.io/c/ultrakill/p/end_4/Notiffy/) and copy the DLL inside to somewhere convenient, then reference it in your project, just like BepIn or other Unity DLLs.
 
 # Usage examples
 
@@ -111,3 +111,7 @@ Notification myNotif = new Notification {
 };
 uint id = NotificationSystem.Notify(myNotif);
 ```
+
+## Tips
+
+- You can use Unity [rich text](https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/manual/RichText.html) in your notifications
