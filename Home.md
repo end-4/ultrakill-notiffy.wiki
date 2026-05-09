@@ -99,7 +99,7 @@ void SendAndListen() {
 
 The above examples shows most things you'll ever need. You can explore the other arguments provided by NotifySend by seeing suggestions in your IDE. Most arguments are similar to the flags of the [`notify-send`](https://man.archlinux.org/man/notify-send.1.en) utility on Linux.
 
-As an alternative to `NotifySend`, You can also manually create and send a `Notification` object:
+As an alternative to `NotifySend`, You can also manually create and send a `Notification` object like below. Note how Actions is a flattened list of string pairs; this is the annoying part of the FreeDesktop spec mentioned earlier.
 
 ```csharp
 using Notiffy.API;
