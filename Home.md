@@ -5,7 +5,7 @@ This wiki will provide examples to demonstrate the use of Notiffy. In most cases
 # General scheme
 
 - The scheme is based on the [FreeDesktop Notifications spec](https://specifications.freedesktop.org/notification/latest-single/). If you're familiar with it, just know the assumption below.
-- Conceptually, notifications can have 3 states: active (shown on popup), closed (not shown as a popup but still live within the notification panel), and deleted (completely forgotten). _The FreeDesktop spec does not have a dismissed state_.
+- Conceptually, notifications can have 3 states: active (shown on popup), closed (not shown as a popup but still live within the notification panel), and deleted (completely forgotten). _The FreeDesktop spec does not have a closed-but-not-deleted state_.
 - Your mod can send a notification, then either
   - Forget about it, if the notification does not have (clickable) actions
   - Store its ID to act on it later, if it has actions and/or you care about it being closed/deleted
