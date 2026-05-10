@@ -1,6 +1,6 @@
 Hi there!
 
-This wiki will provide examples to demonstrate the use of Notiffy. The most important fields are documented in the code, so read it after following the examples if necessary.
+This wiki will provide examples to demonstrate the use of Notiffy. In most cases, your IDE will help you.
 
 # General scheme
 
@@ -12,7 +12,8 @@ This wiki will provide examples to demonstrate the use of Notiffy. The most impo
 
 # Setup
 
-Download Notiffy's [package on Thunderstore](https://thunderstore.io/c/ultrakill/p/end_4/Notiffy/) and copy the DLL inside to somewhere convenient, then reference it in your project, just like BepIn or other Unity DLLs.
+- Download Notiffy's [package on Thunderstore](https://thunderstore.io/c/ultrakill/p/end_4/Notiffy/) 
+- Copy the DLL and the XML files inside to somewhere convenient and reference the DLL in your project (the XML file is for comments in IDE suggestions)
 
 # Usage examples
 
