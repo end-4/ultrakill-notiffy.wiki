@@ -12,8 +12,8 @@ This wiki will provide examples to demonstrate the use of Notiffy. In most cases
 
 # Setup
 
-- Download Notiffy's [package on Thunderstore](https://thunderstore.io/c/ultrakill/p/end_4/Notiffy/) 
-- Copy the DLL and the XML files inside to somewhere convenient and reference the DLL in your project (the XML file is for comments in IDE suggestions)
+- Download Notiffy's latest package [on Thunderstore](https://thunderstore.io/c/ultrakill/p/end_4/Notiffy/) or from [the releases](https://github.com/end-4/ultrakill-notiffy/releases)
+- Copy the DLL and the XML files in `plugins/Notiffy` to somewhere convenient and reference the DLL in your project (the XML file is for comments in IDE suggestions)
 
 # Usage examples
 
