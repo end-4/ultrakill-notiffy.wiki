@@ -29,7 +29,7 @@ Notiffy.API.NotificationSystem.NotifySend("Notification title", "Some body text.
 
 ## Adding an icon
 
-In the above example you should see a simple message icon. But you can customize it! The below example shows how to make it your mod's icon
+In the above example you should see a simple message icon. But you can customize it! You can specify a path with the `iconFilePath` argument or a Sprite with the `iconSprite` argument, like this:
 
 ```csharp
 using System.IO;
@@ -54,6 +54,11 @@ NotificationSystem.NotifySend("Another test notification", "<- Again, with an ic
 ## Actions
 
 You can allow users to make simple choices with actions. The example below declares a function to ask a simple question and logs an identifier of the user choice to the console.
+
+Looks a bit long, but basically
+- Hook/unhook: (un)register the listening
+- `On*`: Stuff that run when the notification is interacted with
+- `SendAndListen`: declares notification buttons, sends the notification, and register the listening
 
 ```csharp
 using System.IO;
